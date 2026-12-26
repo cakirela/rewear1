@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="anasayfa/anasayfa.csproj" />
+  <Project Path="ReWear.ClassLibrary/ReWear.ClassLibrary.csproj" Id="40b6cfcd-7a31-4585-aac6-e5170888f385" />
+</Solution>

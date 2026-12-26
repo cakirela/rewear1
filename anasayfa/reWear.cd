@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="anasayfa.ReWearBaseForm">
+    <Position X="3" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAIAAAAAACAAAAAAAAAAABAAGAAAQ=</HashCode>
+      <FileName>ReWearBaseForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.Oturum">
+    <Position X="19" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAQAAAAAAIAAAAAAAAAAAAAAABAAAAAAA=</HashCode>
+      <FileName>ReWearDb.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.DolapKaydi">
+    <Position X="15.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAICAAAAAAAAACEAAQAAEBIAAAAAAAABAAAAAAEAAAA=</HashCode>
+      <FileName>ReWearDb.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.MarketKaydi">
+    <Position X="17.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAICAAAABAQAACAAAAAAEBAAAAAAAAABAAAAAAIAAAg=</HashCode>
+      <FileName>ReWearDb.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.ReWearDb">
+    <Position X="21" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACBAEQAAAAAQAAAAAEIBAAAAIIAAAACAACgAAgAAAAA=</HashCode>
+      <FileName>ReWearDb.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.ReWearGorselYardimcisi">
+    <Position X="15.5" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAgAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAA=</HashCode>
+      <FileName>ReWearGorselYardimcisi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ReWear.ClassLibrary.kullanici">
+    <Position X="15.25" Y="7.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="anasayfa.AnasayfaForm">
+    <Position X="4.25" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>8xkAIhAAACEAABAAAACAwAQCAMw7AAAA0HQPAQBAAAA=</HashCode>
+      <FileName>AnasayfaForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.dolabım">
+    <Position X="6.5" Y="3.25" Width="1.5" />
+    <NestedTypes>
+      <Class Name="anasayfa.dolabım.Kiyafet" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>dolabım.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAMAEACACAIaAgAIACIAEASABLAgAAAAAGAkCABJFA=</HashCode>
+      <FileName>dolabım.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.KombinYaratForm">
+    <Position X="11.25" Y="0.5" Width="1.5" />
+    <NestedTypes>
+      <Class Name="anasayfa.KombinYaratForm.DolapParcasi" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>kombin_yarat.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="anasayfa.KombinYaratForm.FavoriKombin" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>kombin_yarat.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>IKEMYMQwICGKaAgAQCCICWIbBIDEiQAAAAAJAIgACwQ=</HashCode>
+      <FileName>kombin_yarat.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.login_Sayfasi">
+    <Position X="15.25" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACBAAAQAACQAABAIAACAAAASAAA4AAAAEHAAAQFAAAA=</HashCode>
+      <FileName>login_Sayfasi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.ProfilimForm">
+    <Position X="9.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAEOkEADECAA6AlwEEOIAEDGAAiIgAYZiAABECBEEGA=</HashCode>
+      <FileName>profilim.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.Program">
+    <Position X="15.25" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.reWear_market">
+    <Position X="1.5" Y="5.25" Width="1.5" />
+    <NestedTypes>
+      <Class Name="anasayfa.reWear_market.MarketIlanKaydi" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>reWear_market.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="anasayfa.reWear_market.DolapSecimItem" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>reWear_market.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>BIAMCEAgACAIaAwAKACJAFIaAJLAgwABAAWDkCAQBAA=</HashCode>
+      <FileName>reWear_market.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.uye_ol">
+    <Position X="19" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAEEAAAAqBEQAgIABCCAAACABAAIAAICAAgEDAEigA=</HashCode>
+      <FileName>uye_ol.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.Properties.Resources">
+    <Position X="21.25" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEACCQAAAAACAAAAAABEAAAAQAAAAAAAAAAAhEAIIA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.takas_talep">
+    <Position X="13" Y="0.5" Width="1.5" />
+    <NestedTypes>
+      <Class Name="anasayfa.takas_talep.TakasTalebi" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>takas_talep.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>EABMAkAAACAIaAgAAACAIEGCAACAoAAAAAAIAEAAAAA=</HashCode>
+      <FileName>takas_talep.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.Properties.CopyOfResources">
+    <Position X="19" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEACCQAAAAACAAAAAABEAAAAQAAAAAAAAAAAhEAIIA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="anasayfa.Properties.CopyOfCopyOfResources" Collapsed="true">
+    <Position X="36" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEACCQAAAAACAAAAAABEAAAAQAAAAAAAAAAAhEAIIA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
